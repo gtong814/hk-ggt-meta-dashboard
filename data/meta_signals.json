@@ -1,0 +1,53 @@
+{
+  "updated_at": "2026-11-30 10:27 HKT",
+  "total_scanned": 668,
+  "hsi": {
+    "close": 22749.01,
+    "chg_pct": 0.24,
+    "ema20": 23072.88,
+    "sma50": 23773.01,
+    "regime": "CHOPPY",
+    "exit_mode": "趁強賣出 (震盪/防守)",
+    "hsi_20d_ret": -2.7542500947619564
+  },
+  "signals": [
+    {
+      "ticker": "6690.HK",
+      "tv_symbol": "HKEX:6690",
+      "name": "海尔智家",
+      "close": 21.54,
+      "chg_pct": -0.37,
+      "meta_score": 2,
+      "factors": [
+        "MA支撐帶",
+        "止跌PA"
+      ],
+      "trigger_price": 21.82,
+      "stop_loss": 21.31,
+      "risk_pct": 2.33,
+      "vol_ratio": 0.14,
+      "rs_vs_hsi": 8.86,
+      "ign_date": "2026-11-17",
+      "turnover_m": 351.4
+    },
+    {
+      "ticker": "2423.HK",
+      "tv_symbol": "HKEX:2423",
+      "name": "贝壳-W",
+      "close": 49.14,
+      "chg_pct": 1.7,
+      "meta_score": 2,
+      "factors": [
+        "AVWAP支撐",
+        "止跌PA"
+      ],
+      "trigger_price": 49.22,
+      "stop_loss": 48.09,
+      "risk_pct": 2.3,
+      "vol_ratio": 0.07,
+      "rs_vs_hsi": 8.11,
+      "ign_date": "2026-11-17",
+      "turnover_m": 499.7
+    }
+  ]
+}
