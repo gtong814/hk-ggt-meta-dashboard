@@ -1,94 +1,14 @@
 {
-  "updated_at": "2026-12-02 14:08 HKT",
+  "updated_at": "2026-12-03 18:39 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 22637.88,
-    "chg_pct": -0.71,
-    "ema20": 23019.98,
-    "sma50": 23688.98,
+    "close": 22536.62,
+    "chg_pct": -0.56,
+    "ema20": 22976.14,
+    "sma50": 23638.47,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -5.358051550513176
+    "hsi_20d_ret": -9.115470050773256
   },
-  "signals": [
-    {
-      "ticker": "2877.HK",
-      "tv_symbol": "HKEX:2877",
-      "name": "神威药业",
-      "close": 8.66,
-      "chg_pct": 0.52,
-      "meta_score": 3,
-      "factors": [
-        "MA支撐帶",
-        "AVWAP支撐",
-        "止跌PA"
-      ],
-      "trigger_price": 8.74,
-      "stop_loss": 8.5,
-      "risk_pct": 2.72,
-      "vol_ratio": 0.46,
-      "rs_vs_hsi": 20.82,
-      "ign_date": "2026-11-23",
-      "turnover_m": 15.8
-    },
-    {
-      "ticker": "1997.HK",
-      "tv_symbol": "HKEX:1997",
-      "name": "九龙仓置业",
-      "close": 33.4,
-      "chg_pct": -2.62,
-      "meta_score": 3,
-      "factors": [
-        "MA支撐帶",
-        "S/R互換",
-        "止跌PA"
-      ],
-      "trigger_price": 33.6,
-      "stop_loss": 32.52,
-      "risk_pct": 3.22,
-      "vol_ratio": 0.55,
-      "rs_vs_hsi": 11.66,
-      "ign_date": "2026-11-30",
-      "turnover_m": 141.8
-    },
-    {
-      "ticker": "2423.HK",
-      "tv_symbol": "HKEX:2423",
-      "name": "贝壳-W",
-      "close": 48.68,
-      "chg_pct": -0.37,
-      "meta_score": 3,
-      "factors": [
-        "MA支撐帶",
-        "AVWAP支撐",
-        "止跌PA"
-      ],
-      "trigger_price": 48.9,
-      "stop_loss": 47.75,
-      "risk_pct": 2.35,
-      "vol_ratio": 0.35,
-      "rs_vs_hsi": 7.97,
-      "ign_date": "2026-11-17",
-      "turnover_m": 546.0
-    },
-    {
-      "ticker": "3328.HK",
-      "tv_symbol": "HKEX:3328",
-      "name": "交通银行",
-      "close": 8.81,
-      "chg_pct": -0.4,
-      "meta_score": 2,
-      "factors": [
-        "MA支撐帶",
-        "止跌PA"
-      ],
-      "trigger_price": 8.86,
-      "stop_loss": 8.65,
-      "risk_pct": 2.38,
-      "vol_ratio": 0.44,
-      "rs_vs_hsi": 8.7,
-      "ign_date": "2026-11-26",
-      "turnover_m": 307.2
-    }
-  ]
+  "signals": []
 }
