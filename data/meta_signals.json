@@ -1,14 +1,56 @@
 {
-  "updated_at": "2026-12-05 01:26 HKT",
+  "updated_at": "2026-12-08 06:07 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 22536.62,
-    "chg_pct": -0.56,
-    "ema20": 22976.14,
-    "sma50": 23638.47,
+    "close": 22272.52,
+    "chg_pct": -1.17,
+    "ema20": 22909.13,
+    "sma50": 23587.24,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -9.115470050773256
+    "hsi_20d_ret": -9.024395614354763
   },
-  "signals": []
+  "signals": [
+    {
+      "ticker": "0639.HK",
+      "tv_symbol": "HKEX:639",
+      "name": "首钢资源",
+      "close": 2.68,
+      "chg_pct": 1.7,
+      "meta_score": 4,
+      "factors": [
+        "MA支撐帶",
+        "S/R互換",
+        "AVWAP支撐",
+        "止跌PA"
+      ],
+      "trigger_price": 2.69,
+      "stop_loss": 2.61,
+      "risk_pct": 2.9,
+      "vol_ratio": 0.5,
+      "rs_vs_hsi": 11.75,
+      "ign_date": "2026-11-23",
+      "turnover_m": 24.9
+    },
+    {
+      "ticker": "0013.HK",
+      "tv_symbol": "HKEX:13",
+      "name": "和黄医药",
+      "close": 23.12,
+      "chg_pct": -1.11,
+      "meta_score": 3,
+      "factors": [
+        "MA支撐帶",
+        "AVWAP支撐",
+        "止跌PA"
+      ],
+      "trigger_price": 23.76,
+      "stop_loss": 22.79,
+      "risk_pct": 4.1,
+      "vol_ratio": 0.56,
+      "rs_vs_hsi": 5.12,
+      "ign_date": "2026-11-27",
+      "turnover_m": 110.4
+    }
+  ]
 }
