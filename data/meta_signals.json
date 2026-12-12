@@ -1,110 +1,54 @@
 {
-  "updated_at": "2026-12-11 10:00 HKT",
+  "updated_at": "2026-12-12 09:54 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 21943.68,
-    "chg_pct": -2.23,
-    "ema20": 22709.95,
-    "sma50": 23404.33,
+    "close": 22424.43,
+    "chg_pct": -0.08,
+    "ema20": 22755.73,
+    "sma50": 23413.94,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -8.600565325927988
+    "hsi_20d_ret": -6.598153750234492
   },
   "signals": [
     {
-      "ticker": "6186.HK",
-      "tv_symbol": "HKEX:6186",
-      "name": "中国飞鹤",
-      "close": 3.04,
-      "chg_pct": 0.83,
-      "meta_score": 2,
+      "ticker": "0013.HK",
+      "tv_symbol": "HKEX:13",
+      "name": "和黄医药",
+      "close": 23.26,
+      "chg_pct": -1.52,
+      "meta_score": 3,
       "factors": [
         "MA支撐帶",
-        "AVWAP支撐"
+        "AVWAP支撐",
+        "止跌PA"
       ],
-      "trigger_price": 3.06,
-      "stop_loss": 2.96,
-      "risk_pct": 3.32,
-      "vol_ratio": 0.07,
-      "rs_vs_hsi": 18.95,
-      "ign_date": "2026-12-01",
-      "turnover_m": 103.5
+      "trigger_price": 23.38,
+      "stop_loss": 22.52,
+      "risk_pct": 3.66,
+      "vol_ratio": 0.57,
+      "rs_vs_hsi": 6.51,
+      "ign_date": "2026-11-27",
+      "turnover_m": 110.3
     },
     {
       "ticker": "1766.HK",
       "tv_symbol": "HKEX:1766",
       "name": "中国中车",
-      "close": 5.84,
-      "chg_pct": -1.18,
+      "close": 5.91,
+      "chg_pct": -0.17,
       "meta_score": 2,
       "factors": [
         "AVWAP支撐",
         "止跌PA"
       ],
-      "trigger_price": 5.89,
+      "trigger_price": 5.91,
       "stop_loss": 5.79,
-      "risk_pct": 1.68,
-      "vol_ratio": 0.04,
-      "rs_vs_hsi": 16.24,
+      "risk_pct": 2.1,
+      "vol_ratio": 0.63,
+      "rs_vs_hsi": 15.35,
       "ign_date": "2026-12-10",
-      "turnover_m": 118.2
-    },
-    {
-      "ticker": "1364.HK",
-      "tv_symbol": "HKEX:1364",
-      "name": "古茗",
-      "close": 24.26,
-      "chg_pct": 0.58,
-      "meta_score": 2,
-      "factors": [
-        "S/R互換",
-        "止跌PA"
-      ],
-      "trigger_price": 24.38,
-      "stop_loss": 23.63,
-      "risk_pct": 3.09,
-      "vol_ratio": 0.15,
-      "rs_vs_hsi": 12.02,
-      "ign_date": "2026-12-07",
-      "turnover_m": 73.5
-    },
-    {
-      "ticker": "0013.HK",
-      "tv_symbol": "HKEX:13",
-      "name": "和黄医药",
-      "close": 23.0,
-      "chg_pct": -2.62,
-      "meta_score": 2,
-      "factors": [
-        "MA支撐帶",
-        "止跌PA"
-      ],
-      "trigger_price": 23.32,
-      "stop_loss": 22.77,
-      "risk_pct": 2.37,
-      "vol_ratio": 0.03,
-      "rs_vs_hsi": 7.4,
-      "ign_date": "2026-11-27",
-      "turnover_m": 107.2
-    },
-    {
-      "ticker": "6055.HK",
-      "tv_symbol": "HKEX:6055",
-      "name": "中烟香港",
-      "close": 24.92,
-      "chg_pct": -2.27,
-      "meta_score": 2,
-      "factors": [
-        "MA支撐帶",
-        "止跌PA"
-      ],
-      "trigger_price": 25.34,
-      "stop_loss": 24.69,
-      "risk_pct": 2.56,
-      "vol_ratio": 0.1,
-      "rs_vs_hsi": 2.71,
-      "ign_date": "2026-12-07",
-      "turnover_m": 45.7
+      "turnover_m": 122.0
     }
   ]
 }
