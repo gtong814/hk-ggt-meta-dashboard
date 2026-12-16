@@ -1,72 +1,35 @@
 {
-  "updated_at": "2026-12-16 11:56 HKT",
+  "updated_at": "2026-12-17 03:08 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 21934.12,
-    "chg_pct": -1.78,
-    "ema20": 22599.82,
-    "sma50": 23291.3,
+    "close": 22126.36,
+    "chg_pct": -0.92,
+    "ema20": 22618.12,
+    "sma50": 23295.15,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -6.69576060782725
+    "hsi_20d_ret": -5.87800135641009
   },
   "signals": [
-    {
-      "ticker": "1302.HK",
-      "tv_symbol": "HKEX:1302",
-      "name": "先健科技",
-      "close": 1.72,
-      "chg_pct": 1.78,
-      "meta_score": 2,
-      "factors": [
-        "S/R互換",
-        "AVWAP支撐"
-      ],
-      "trigger_price": 1.72,
-      "stop_loss": 1.65,
-      "risk_pct": 3.75,
-      "vol_ratio": 0.62,
-      "rs_vs_hsi": 24.97,
-      "ign_date": "2026-12-10",
-      "turnover_m": 29.4
-    },
     {
       "ticker": "0956.HK",
       "tv_symbol": "HKEX:956",
       "name": "新天绿色能源",
-      "close": 3.27,
-      "chg_pct": -0.46,
-      "meta_score": 2,
+      "close": 3.28,
+      "chg_pct": -0.91,
+      "meta_score": 3,
       "factors": [
         "MA支撐帶",
+        "AVWAP支撐",
         "止跌PA"
       ],
       "trigger_price": 3.3,
-      "stop_loss": 3.2,
-      "risk_pct": 3.01,
-      "vol_ratio": 0.3,
-      "rs_vs_hsi": 7.31,
+      "stop_loss": 3.23,
+      "risk_pct": 2.1,
+      "vol_ratio": 0.49,
+      "rs_vs_hsi": 6.96,
       "ign_date": "2026-12-01",
-      "turnover_m": 18.1
-    },
-    {
-      "ticker": "6055.HK",
-      "tv_symbol": "HKEX:6055",
-      "name": "中烟香港",
-      "close": 25.4,
-      "chg_pct": -1.63,
-      "meta_score": 2,
-      "factors": [
-        "MA支撐帶",
-        "AVWAP支撐"
-      ],
-      "trigger_price": 25.96,
-      "stop_loss": 24.85,
-      "risk_pct": 4.26,
-      "vol_ratio": 0.3,
-      "rs_vs_hsi": 3.94,
-      "ign_date": "2026-12-07",
-      "turnover_m": 46.2
+      "turnover_m": 18.4
     }
   ]
 }
