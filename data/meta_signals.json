@@ -1,56 +1,35 @@
 {
-  "updated_at": "2026-12-17 23:22 HKT",
+  "updated_at": "2026-12-18 23:20 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 21872.67,
-    "chg_pct": -0.38,
-    "ema20": 22490.14,
-    "sma50": 23203.51,
+    "close": 22006.64,
+    "chg_pct": 0.61,
+    "ema20": 22444.1,
+    "sma50": 23167.93,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -4.242033862768835
+    "hsi_20d_ret": -1.8034168443821996
   },
   "signals": [
     {
-      "ticker": "1364.HK",
-      "tv_symbol": "HKEX:1364",
-      "name": "古茗",
-      "close": 24.06,
-      "chg_pct": -1.15,
-      "meta_score": 4,
+      "ticker": "1302.HK",
+      "tv_symbol": "HKEX:1302",
+      "name": "先健科技",
+      "close": 1.74,
+      "chg_pct": 0.58,
+      "meta_score": 3,
       "factors": [
-        "MA支撐帶",
         "S/R互換",
         "AVWAP支撐",
         "止跌PA"
       ],
-      "trigger_price": 24.24,
-      "stop_loss": 23.7,
-      "risk_pct": 2.24,
-      "vol_ratio": 0.43,
-      "rs_vs_hsi": 6.98,
-      "ign_date": "2026-12-07",
-      "turnover_m": 88.3
-    },
-    {
-      "ticker": "6055.HK",
-      "tv_symbol": "HKEX:6055",
-      "name": "中烟香港",
-      "close": 25.12,
-      "chg_pct": -1.1,
-      "meta_score": 3,
-      "factors": [
-        "MA支撐帶",
-        "AVWAP支撐",
-        "止跌PA"
-      ],
-      "trigger_price": 25.42,
-      "stop_loss": 24.78,
-      "risk_pct": 2.52,
-      "vol_ratio": 0.29,
-      "rs_vs_hsi": 2.98,
-      "ign_date": "2026-12-07",
-      "turnover_m": 43.3
+      "trigger_price": 1.75,
+      "stop_loss": 1.7,
+      "risk_pct": 3.02,
+      "vol_ratio": 0.75,
+      "rs_vs_hsi": 30.32,
+      "ign_date": "2026-12-10",
+      "turnover_m": 31.1
     }
   ]
 }
