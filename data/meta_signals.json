@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-18 23:20 HKT",
+  "updated_at": "2026-12-22 02:13 HKT",
   "total_scanned": 668,
   "hsi": {
     "close": 22006.64,
     "chg_pct": 0.61,
-    "ema20": 22444.1,
+    "ema20": 22444.09,
     "sma50": 23167.93,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
@@ -26,7 +26,7 @@
       "trigger_price": 1.75,
       "stop_loss": 1.7,
       "risk_pct": 3.02,
-      "vol_ratio": 0.75,
+      "vol_ratio": 0.76,
       "rs_vs_hsi": 30.32,
       "ign_date": "2026-12-10",
       "turnover_m": 31.1
