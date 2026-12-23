@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23 00:10 HKT",
+  "updated_at": "2026-12-23 23:59 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 22214.8,
-    "chg_pct": 0.95,
-    "ema20": 22422.26,
-    "sma50": 23128.0,
+    "close": 22593.49,
+    "chg_pct": 1.7,
+    "ema20": 22438.56,
+    "sma50": 23094.45,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -0.7547418409795448
+    "hsi_20d_ret": 1.6824740136673455
   },
   "signals": []
 }
