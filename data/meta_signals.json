@@ -1,14 +1,53 @@
 {
-  "updated_at": "2026-12-23 23:59 HKT",
+  "updated_at": "2026-12-24 23:55 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 22593.49,
-    "chg_pct": 1.7,
-    "ema20": 22438.56,
-    "sma50": 23094.45,
+    "close": 22697.41,
+    "chg_pct": 0.46,
+    "ema20": 22448.28,
+    "sma50": 23019.82,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": 1.6824740136673455
+    "hsi_20d_ret": 2.1169380438575525
   },
-  "signals": []
+  "signals": [
+    {
+      "ticker": "1302.HK",
+      "tv_symbol": "HKEX:1302",
+      "name": "先健科技",
+      "close": 1.76,
+      "chg_pct": 5.07,
+      "meta_score": 2,
+      "factors": [
+        "MA支撐帶",
+        "AVWAP支撐"
+      ],
+      "trigger_price": 1.76,
+      "stop_loss": 1.66,
+      "risk_pct": 5.68,
+      "vol_ratio": 0.72,
+      "rs_vs_hsi": 28.74,
+      "ign_date": "2026-12-10",
+      "turnover_m": 35.6
+    },
+    {
+      "ticker": "0268.HK",
+      "tv_symbol": "HKEX:268",
+      "name": "金蝶国际",
+      "close": 8.72,
+      "chg_pct": -0.46,
+      "meta_score": 2,
+      "factors": [
+        "AVWAP支撐",
+        "止跌PA"
+      ],
+      "trigger_price": 8.85,
+      "stop_loss": 8.58,
+      "risk_pct": 3.01,
+      "vol_ratio": 0.39,
+      "rs_vs_hsi": 14.78,
+      "ign_date": "2026-12-21",
+      "turnover_m": 183.8
+    }
+  ]
 }
