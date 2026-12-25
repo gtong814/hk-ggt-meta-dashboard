@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 23:55 HKT",
+  "updated_at": "2026-12-25 23:58 HKT",
   "total_scanned": 668,
   "hsi": {
     "close": 22697.41,
@@ -15,20 +15,20 @@
       "ticker": "1302.HK",
       "tv_symbol": "HKEX:1302",
       "name": "先健科技",
-      "close": 1.76,
-      "chg_pct": 5.07,
+      "close": 1.75,
+      "chg_pct": 4.78,
       "meta_score": 2,
       "factors": [
-        "MA支撐帶",
-        "AVWAP支撐"
+        "S/R互換",
+        "止跌PA"
       ],
-      "trigger_price": 1.76,
-      "stop_loss": 1.66,
-      "risk_pct": 5.68,
-      "vol_ratio": 0.72,
-      "rs_vs_hsi": 28.74,
+      "trigger_price": 1.75,
+      "stop_loss": 1.74,
+      "risk_pct": 0.85,
+      "vol_ratio": 0.0,
+      "rs_vs_hsi": 28.37,
       "ign_date": "2026-12-10",
-      "turnover_m": 35.6
+      "turnover_m": 34.2
     },
     {
       "ticker": "0268.HK",
@@ -41,13 +41,13 @@
         "AVWAP支撐",
         "止跌PA"
       ],
-      "trigger_price": 8.85,
-      "stop_loss": 8.58,
-      "risk_pct": 3.01,
-      "vol_ratio": 0.39,
+      "trigger_price": 8.72,
+      "stop_loss": 8.65,
+      "risk_pct": 0.8,
+      "vol_ratio": 0.0,
       "rs_vs_hsi": 14.78,
       "ign_date": "2026-12-21",
-      "turnover_m": 183.8
+      "turnover_m": 179.9
     }
   ]
 }
