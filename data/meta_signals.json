@@ -1,14 +1,34 @@
 {
-  "updated_at": "2026-12-30 00:47 HKT",
+  "updated_at": "2026-12-31 00:30 HKT",
   "total_scanned": 668,
   "hsi": {
-    "close": 22383.55,
-    "chg_pct": -1.38,
-    "ema20": 22442.12,
-    "sma50": 22986.24,
+    "close": 22496.09,
+    "chg_pct": 0.5,
+    "ema20": 22447.26,
+    "sma50": 22952.42,
     "regime": "CHOPPY",
     "exit_mode": "趁強賣出 (震盪/防守)",
-    "hsi_20d_ret": -1.3713236857129663
+    "hsi_20d_ret": -1.7742215533218197
   },
-  "signals": []
+  "signals": [
+    {
+      "ticker": "6198.HK",
+      "tv_symbol": "HKEX:6198",
+      "name": "青岛港",
+      "close": 8.8,
+      "chg_pct": -0.9,
+      "meta_score": 2,
+      "factors": [
+        "AVWAP支撐",
+        "止跌PA"
+      ],
+      "trigger_price": 8.92,
+      "stop_loss": 8.72,
+      "risk_pct": 2.21,
+      "vol_ratio": 0.54,
+      "rs_vs_hsi": 18.33,
+      "ign_date": "2026-12-28",
+      "turnover_m": 24.8
+    }
+  ]
 }
